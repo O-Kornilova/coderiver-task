@@ -1,5 +1,5 @@
 import { Canvas } from '@react-three/fiber'
-import { EffectComposer, Bloom } from '@react-three/postprocessing'
+import { EffectComposer, Bloom } from '@react-three/'
 import { Navigation } from './Navigation'
 import { HeroContent } from './HeroContent'
 import { ParticleBackgroundV3 } from './ParticleBackgroundV3'
